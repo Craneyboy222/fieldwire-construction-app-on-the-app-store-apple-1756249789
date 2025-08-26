@@ -1,0 +1,12 @@
+{
+  "agent": {
+    "name": "enterprise-ai-agent",
+    "version": "1.0.0",
+    "capabilities": ["contextual-awareness", "predictive-analytics", "natural-language-processing"],
+    "integration": {
+      "api": {
+        "url": "https://api.enterprise.com/ai"
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+/* Kubernetes manifest for deploying the ELK stack (Elasticsearch, Logstash, Kibana) for centralized logging and log management. */

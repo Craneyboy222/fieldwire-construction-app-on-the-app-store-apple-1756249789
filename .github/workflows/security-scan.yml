@@ -1,0 +1,1 @@
+/* GitHub Actions workflow for security scanning using tools like Snyk or Trivy, scheduled to run daily and on pull requests. */

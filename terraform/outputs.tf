@@ -1,0 +1,1 @@
+/* Terraform outputs file to define the outputs of the infrastructure setup, such as the EKS cluster endpoint, RDS endpoint, and S3 bucket names. */

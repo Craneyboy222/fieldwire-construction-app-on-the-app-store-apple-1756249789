@@ -1,0 +1,1 @@
+/* Terraform configuration for provisioning AWS resources such as EC2, S3, RDS, and EKS cluster with proper IAM roles and policies. */

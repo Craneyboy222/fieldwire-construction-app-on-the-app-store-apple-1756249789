@@ -1,0 +1,1 @@
+/* Filebeat configuration for collecting and shipping logs to Logstash or Elasticsearch from application pods. */

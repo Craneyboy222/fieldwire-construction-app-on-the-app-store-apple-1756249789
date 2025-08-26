@@ -1,0 +1,1 @@
+/* Kubernetes deployment manifest for the application, including service definitions, config maps, secrets, and volume mounts for S3 and RDS connectivity. Proper resource requests and limits should be set for CPU and memory. */

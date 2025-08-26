@@ -1,0 +1,1 @@
+/* Terraform variables file to define and manage input variables for the infrastructure setup. */

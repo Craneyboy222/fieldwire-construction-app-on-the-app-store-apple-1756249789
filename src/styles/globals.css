@@ -1,0 +1,39 @@
+/* Global styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  @apply h-full w-full bg-gray-100 text-gray-800;
+  font-family: 'Inter', sans-serif;
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-800;
+}
+
+button {
+  @apply bg-blue-600 text-white font-semibold py-2 px-4 rounded-md;
+  &:hover {
+    @apply bg-blue-700;
+  }
+}
+
+input, textarea {
+  @apply border border-gray-300 rounded-md p-2 w-full;
+  &:focus {
+    @apply border-blue-500 outline-none;
+  }
+}
+
+.container {
+  @apply mx-auto px-4;
+}
+
+.hidden {
+  @apply hidden;
+}
+
+.visible {
+  @apply block;
+}

@@ -1,0 +1,44 @@
+cdn:
+  provider: 'aws-cloudfront'
+  distributionId: 'YOUR_DISTRIBUTION_ID'
+  staticAssetsPath: '/path/to/static/assets'
+
+load_balancer:
+  type: 'application'
+  provider: 'aws-elb'
+  settings:
+    - minInstances: 2
+    - maxInstances: 10
+    - targetUtilization: 75
+
+monitoring:
+  provider: 'aws-cloudwatch'
+  metrics:
+    - responseTime: true
+    - errorRate: true
+    - requestsPerMinute: true
+
+ci_cd:
+  githubActions:
+    performanceTest:
+      steps:
+        - name: Run Performance Tests
+          run: npm run test:performance
+
+frontend_optimization:
+  codeSplitting: true
+  lazyLoading: true
+
+performance_testing:
+  tool: 'k6'
+  scenarios:
+    - name: 'load_test'
+      executor: 'ramping-vus'
+      startVUs: 0
+      stages:
+        - duration: '2m'
+          target: 100
+        - duration: '5m'
+          target: 100
+        - duration: '2m'
+          target: 0

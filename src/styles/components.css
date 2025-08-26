@@ -1,0 +1,40 @@
+/* Component styles */
+.card {
+  @apply bg-white shadow-md rounded-lg p-4;
+}
+
+.card-header {
+  @apply font-bold text-xl mb-2;
+}
+
+.card-content {
+  @apply text-gray-700;
+}
+
+.navbar {
+  @apply bg-white shadow-sm fixed w-full top-0 z-10;
+}
+
+.nav-link {
+  @apply text-gray-600 px-4 py-2 hover:bg-gray-200;
+}
+
+.modal {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center;
+}
+
+.modal-content {
+  @apply bg-white p-6 rounded-lg shadow-lg w-1/2;
+}
+
+table {
+  @apply min-w-full bg-white;
+}
+
+thead {
+  @apply bg-gray-200;
+}
+td, th {
+  @apply p-4 border-b;
+  text-align: left;
+}

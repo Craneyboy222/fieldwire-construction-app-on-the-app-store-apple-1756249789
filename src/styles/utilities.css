@@ -1,0 +1,36 @@
+/* Utility styles */
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.text-center {
+  @apply text-center;
+}
+
+.text-right {
+  @apply text-right;
+}
+
+.mt-4 {
+  @apply mt-4;
+}
+
+.mb-4 {
+  @apply mb-4;
+}
+
+.mx-auto {
+  @apply mx-auto;
+}
+
+.p-4 {
+  @apply p-4;
+}
+
+.rounded-full {
+  @apply rounded-full;
+}
+
+.shadow-lg {
+  @apply shadow-lg;
+}

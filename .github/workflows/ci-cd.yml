@@ -1,0 +1,1 @@
+/* GitHub Actions workflow file for CI/CD, including steps for code checkout, linting, testing, building Docker images, security scanning, and deploying to Kubernetes. Includes blue-green deployment strategy and rollback mechanisms. */
